@@ -211,6 +211,9 @@
     "boostkit/oceanbase": {
       "extendConfig": "base"
     },
+    "boostkit/kraio": {
+      "extendConfig": "base"
+    },
     "boostkit/boostmedia": {
       "extendConfig": "base"
     },
