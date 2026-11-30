@@ -11,6 +11,12 @@ branches:
   - name: Redis-7.0.15
     type: public
     create_from: master
+  - name: Redis-4.0.14-kbaio
+    type: public
+    create_from: master
+  - name: Redis-6.0.20-kbaio
+    type: public
+    create_from: master
   - name: OceanBase-4.2.5.6
     type: public
     create_from: master
