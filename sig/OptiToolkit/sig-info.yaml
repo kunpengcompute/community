@@ -10,6 +10,10 @@ maintainers:
     name: 陈键杨
     organization: huawei
     email: chenjianyang1@huawei.com
+  - gitcode_id: IanChen
+    name: 陈彦臻
+    organization: huawei
+    email: chenyanzhen4@huawei.com
 repositories:
   - repo:
       - boostkit/kaot
@@ -26,3 +30,11 @@ repositories:
         name: 杨智博
         organization: huawei
         email: yangzhibo6@huawei.com
+      - gitcode_id: IanChen
+        name: 陈彦臻
+        organization: huawei
+        email: chenyanzhen4@huawei.com
+      - gitcode_id: heeeee
+        name: 何梓冕
+        organization: huawei
+        email: hezimian@huawei.com

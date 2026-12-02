@@ -215,6 +215,10 @@ repositories:
         name: 陈键杨
         organization: huawei
         email: chenjianyang1@huawei.com
+      - gitcode_id: IanChen
+        name: 陈彦臻
+        organization: huawei
+        email: chenyanzhen4@huawei.com
       - gitcode_id: Shunrei
         name: 张春丽
         organization: huawei
