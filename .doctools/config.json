@@ -355,6 +355,9 @@
     "boostkit/cloud-virtual": {
       "extendConfig": "base"
     },
+    "boostkit/e2b-infra": {
+      "extendConfig": "base"
+    },
     "boostkit/boostkit-bigdata": {
       "extendConfig": "base"
     },
