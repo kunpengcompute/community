@@ -1,6 +1,9 @@
 name: x265
-type: private
+type: public
 description: "x265 SIG信息"
 branches:
   - name: master
     type: protected
+  - name: dev-opt
+    type: protected
+    create_from: master
