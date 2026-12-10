@@ -3,7 +3,7 @@ description: DocTransFlow 工具的权限配置文件，用于申请 TW / Domain
 mentors: []
 
 # 领域/产品：
-# 鲲鹏：BoostKit、DevKit、HPCKit、openUBMC、openGauss、openEuler、DA Kit
+# 鲲鹏：BoostKit, DevKit, HPCKit, openUBMC, openGauss, openEuler, DA Kit
 
 
 
@@ -15,11 +15,11 @@ Domain Manager:
   - gitcode_id: gengxueping
     name: gengxueping
     domain: "鲲鹏"
-    products: [BoostKit、DevKit、HPCKit、openUBMC、openGauss、openEuler、DA Kit]
+    products: [BoostKit, DevKit, HPCKit, openUBMC, openGauss, openEuler, DA Kit]
   - gitcode_id: FlussGold
     name: weishengling
     domain: "鲲鹏"
-    products: [BoostKit、DevKit、HPCKit、openUBMC、openGauss、openEuler、DA Kit]
+    products: [BoostKit, DevKit, HPCKit, openUBMC, openGauss, openEuler, DA Kit]
   - gitcode_id: qiuqianhw
     name: qiuqian
     domain: "鲲鹏"
@@ -63,18 +63,18 @@ Translator:
   - gitcode_id: liupengroc
     name: liupeng
     domain: "鲲鹏"
-    products: [BoostKit、DevKit、HPCKit、openUBMC、openGauss、openEuler、DA Kit]
+    products: [BoostKit, DevKit, HPCKit, openUBMC, openGauss, openEuler, DA Kit]
   - gitcode_id: Nicklaus
     name: qiushupeng
     domain: "鲲鹏"
-    products: [BoostKit、DevKit、HPCKit、openUBMC、openGauss、openEuler、DA Kit]
+    products: [BoostKit, DevKit, HPCKit, openUBMC, openGauss, openEuler, DA Kit]
   - gitcode_id: hcy1012
     name: hechunyan
     domain: "鲲鹏"
-    products: [BoostKit、DevKit、HPCKit、openUBMC、openGauss、openEuler、DA Kit]
+    products: [BoostKit, DevKit, HPCKit, openUBMC, openGauss, openEuler, DA Kit]
   - gitcode_id: yalin7
     name: leiyalin
     domain: "鲲鹏"
-    products: [BoostKit、DevKit、HPCKit、openUBMC、openGauss、openEuler、DA Kit]
+    products: [BoostKit, DevKit, HPCKit, openUBMC, openGauss, openEuler, DA Kit]
 
 
