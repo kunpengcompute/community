@@ -3,7 +3,7 @@ description: DocTransFlow 工具的权限配置文件，用于申请 TW / Domain
 mentors: []
 
 # 领域/产品：
-# 鲲鹏：BoostKit, DevKit, HPC, openUBMC, openGauss, openEuler, DA Kit
+# 鲲鹏：BoostKit, DevKit, HPC, openUBMC, openGauss, openEuler, DA Kit, Beiming
 
 
 
@@ -15,11 +15,11 @@ Domain Manager:
   - gitcode_id: gengxueping
     name: gengxueping
     domain: "鲲鹏"
-    products: [BoostKit,DevKit,HPC,openUBMC,openGauss,openEuler,DA Kit]
+    products: [BoostKit,DevKit,HPC,openUBMC,openGauss,openEuler,DAKit]
   - gitcode_id: FlussGold
     name: weishengling
     domain: "鲲鹏"
-    products: [BoostKit,DevKit,HPC,openUBMC,openGauss,openEuler,DA Kit]
+    products: [BoostKit,DevKit,HPC,openUBMC,openGauss,openEuler,DAKit]
   - gitcode_id: qiuqianhw
     name: qiuqian
     domain: "鲲鹏"
@@ -58,24 +58,52 @@ TW:
     name: shenjunjie
     domain: "鲲鹏"
     products: [HPC]
+  - gitcode_id: GemmaCao
+    name: caoqiujin
+    domain: "鲲鹏"
+    products: [Beiming]
+  - gitcode_id: xuke--
+    name: xuke
+    domain: "鲲鹏"
+    products: [Beiming]
+  - gitcode_id: whytao
+    name: weitao
+    domain: "鲲鹏"
+    products: [Beiming]    
+  - gitcode_id: protues
+    name: zhangyingcai
+    domain: "鲲鹏"
+    products: [DevKit,DAKit]
+  - gitcode_id: lixiyu
+    name: lixiyu
+    domain: "鲲鹏"
+    products: [DevKit]
+  - gitcode_id: ycl147369
+    name: yuchanglei
+    domain: "鲲鹏"
+    products: [DevKit]    
+  - gitcode_id: ffchunmei
+    name: fengchunmei
+    domain: "鲲鹏"
+    products: [DevKit]  
 
 Translator:
   - gitcode_id: liupengroc
     name: liupeng
     domain: "鲲鹏"
-    products: [BoostKit,DevKit,HPC,openUBMC,openGauss,openEuler,DA Kit]
+    products: [BoostKit,DevKit,HPC,openUBMC,openGauss,openEuler,DAKit]
   - gitcode_id: Nicklaus
     name: qiushupeng
     domain: "鲲鹏"
-    products: [BoostKit,DevKit,HPC,openUBMC,openGauss,openEuler,DA Kit]
+    products: [BoostKit,DevKit,HPC,openUBMC,openGauss,openEuler,DAKit]
   - gitcode_id: hcy1012
     name: hechunyan
     domain: "鲲鹏"
-    products: [BoostKit,DevKit,HPC,openUBMC,openGauss,openEuler,DA Kit]
+    products: [BoostKit,DevKit,HPC,openUBMC,openGauss,openEuler,DAKit]
   - gitcode_id: yalin7
     name: leiyalin
     domain: "鲲鹏"
-    products: [BoostKit,DevKit,HPC,openUBMC,openGauss,openEuler,DA Kit]
+    products: [BoostKit,DevKit,HPC,openUBMC,openGauss,openEuler,DAKit]
 
 repositories:
   - BoostKit/community
