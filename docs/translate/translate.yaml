@@ -11,15 +11,15 @@ Domain Manager:
   - gitcode_id: congzhaohw
     name: congzhao
     domain: "鲲鹏"
-    products: [BoostKit]         # 支持设置多个产品，以英文逗号隔开
+    products: [BoostKit]         # 支持设置多个产品，以英文逗号隔开，逗号间不要有空格
   - gitcode_id: gengxueping
     name: gengxueping
     domain: "鲲鹏"
-    products: [BoostKit, DevKit, HPCKit, openUBMC, openGauss, openEuler, DA Kit]
+    products: [BoostKit,DevKit,HPCKit,openUBMC,openGauss,openEuler,DA Kit]
   - gitcode_id: FlussGold
     name: weishengling
     domain: "鲲鹏"
-    products: [BoostKit, DevKit, HPCKit, openUBMC, openGauss, openEuler, DA Kit]
+    products: [BoostKit,DevKit,HPCKit,openUBMC,openGauss,openEuler,DA Kit]
   - gitcode_id: qiuqianhw
     name: qiuqian
     domain: "鲲鹏"
@@ -63,19 +63,19 @@ Translator:
   - gitcode_id: liupengroc
     name: liupeng
     domain: "鲲鹏"
-    products: [BoostKit, DevKit, HPCKit, openUBMC, openGauss, openEuler, DA Kit]
+    products: [BoostKit,DevKit,HPCKit,openUBMC,openGauss,openEuler,DA Kit]
   - gitcode_id: Nicklaus
     name: qiushupeng
     domain: "鲲鹏"
-    products: [BoostKit, DevKit, HPCKit, openUBMC, openGauss, openEuler, DA Kit]
+    products: [BoostKit,DevKit,HPCKit,openUBMC,openGauss,openEuler,DA Kit]
   - gitcode_id: hcy1012
     name: hechunyan
     domain: "鲲鹏"
-    products: [BoostKit, DevKit, HPCKit, openUBMC, openGauss, openEuler, DA Kit]
+    products: [BoostKit,DevKit,HPCKit,openUBMC,openGauss,openEuler,DA Kit]
   - gitcode_id: yalin7
     name: leiyalin
     domain: "鲲鹏"
-    products: [BoostKit, DevKit, HPCKit, openUBMC, openGauss, openEuler, DA Kit]
+    products: [BoostKit,DevKit,HPCKit,openUBMC,openGauss,openEuler,DA Kit]
 
 repositories:
   - BoostKit/community
