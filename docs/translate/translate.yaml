@@ -1,0 +1,109 @@
+name: doctransflow-role-config
+description: DocTransFlow 工具的权限配置文件，用于申请 TW / Domain Manager / Translator 三种角色的操作权限、以及所属领域与产品。
+mentors: []
+
+# 领域/产品：
+# 鲲鹏：BoostKit, DevKit, HPC, openUBMC, openGauss, openEuler, DA Kit, Beiming
+
+
+
+Domain Manager:
+  - gitcode_id: congzhaohw
+    name: congzhao
+    domain: "鲲鹏"
+    products: [BoostKit]         # 支持设置多个产品，以英文逗号隔开，逗号间不要有空格
+  - gitcode_id: gengxueping
+    name: gengxueping
+    domain: "鲲鹏"
+    products: [BoostKit,DevKit,HPC,openUBMC,openGauss,openEuler,DAKit]
+  - gitcode_id: FlussGold
+    name: weishengling
+    domain: "鲲鹏"
+    products: [BoostKit,DevKit,HPC,openUBMC,openGauss,openEuler,DAKit]
+  - gitcode_id: qiuqianhw
+    name: qiuqian
+    domain: "鲲鹏"
+    products: [DevKit]
+  - gitcode_id: wuguiyuan
+    name: wuguiyuan
+    domain: "鲲鹏"
+    products: [HPC]    
+
+TW:
+  - gitcode_id: wyc3111
+    name: weiyangchun
+    domain: "鲲鹏"
+    products: [BoostKit]
+  - gitcode_id: Zephyr_601
+    name: gongzhenan
+    domain: "鲲鹏"
+    products: [BoostKit]
+  - gitcode_id: a_little
+    name: luoqingmei
+    domain: "鲲鹏"
+    products: [BoostKit]
+  - gitcode_id: yyyovo
+    name: zhangshuyi
+    domain: "鲲鹏"
+    products: [BoostKit]
+  - gitcode_id: ZhengYang354366
+    name: yangzheng
+    domain: "鲲鹏"
+    products: [BoostKit]
+  - gitcode_id: H15941248221
+    name: hezhiqiang
+    domain: "鲲鹏"
+    products: [HPC]
+  - gitcode_id: gcw_G4qh3ddY
+    name: shenjunjie
+    domain: "鲲鹏"
+    products: [HPC]
+  - gitcode_id: GemmaCao
+    name: caoqiujin
+    domain: "鲲鹏"
+    products: [Beiming]
+  - gitcode_id: xuke--
+    name: xuke
+    domain: "鲲鹏"
+    products: [Beiming]
+  - gitcode_id: whytao
+    name: weitao
+    domain: "鲲鹏"
+    products: [Beiming]    
+  - gitcode_id: protues
+    name: zhangyingcai
+    domain: "鲲鹏"
+    products: [DevKit,DAKit]
+  - gitcode_id: lixiyu
+    name: lixiyu
+    domain: "鲲鹏"
+    products: [DevKit]
+  - gitcode_id: ycl147369
+    name: yuchanglei
+    domain: "鲲鹏"
+    products: [DevKit]    
+  - gitcode_id: ffchunmei
+    name: fengchunmei
+    domain: "鲲鹏"
+    products: [DevKit]  
+
+Translator:
+  - gitcode_id: liupengroc
+    name: liupeng
+    domain: "鲲鹏"
+    products: [BoostKit,DevKit,HPC,openUBMC,openGauss,openEuler,DAKit]
+  - gitcode_id: Nicklaus
+    name: qiushupeng
+    domain: "鲲鹏"
+    products: [BoostKit,DevKit,HPC,openUBMC,openGauss,openEuler,DAKit]
+  - gitcode_id: hcy1012
+    name: hechunyan
+    domain: "鲲鹏"
+    products: [BoostKit,DevKit,HPC,openUBMC,openGauss,openEuler,DAKit]
+  - gitcode_id: yalin7
+    name: leiyalin
+    domain: "鲲鹏"
+    products: [BoostKit,DevKit,HPC,openUBMC,openGauss,openEuler,DAKit]
+
+repositories:
+  - BoostKit/community
