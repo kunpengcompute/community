@@ -10,24 +10,25 @@ maintainers:
     name: 魏圣凌
     organization: huawei
     email: weishengling@huawei.com
+  - gitcode_id: congzhaohw
+    name: zhaocong
+    organization: huawei
+    email: zhaocong2@@huawei.com    
 repositories:
   - repo:
-      - boostkit/Doc
+      - boostkit/docs
       - boostkit/boost-x
       - boostkit/.gitcode
       - boostkit/boostkit-agreements
+      - boostkit/doc-mcp      
     committers:
-      - gitcode_id: congzhaohw
-        name: 赵聪
-        organization: huawei
-        email: zhaocong2@@huawei.com
       - gitcode_id: qiuqianhw
         name: 邱仟
         organization: huawei
         email: qiuqian6@huawei.com
-      - gitcode_id: Jane_W
-        name: 魏婧涵
+      - gitcode_id: wuguiyuan
+        name: wuguiyuan
         organization: huawei
-        email: weijinghan@huawei.com
+        email: wuguiyuan@huawei.com
   - repo:
       - boostkit/doc-mcp

@@ -1,0 +1,6 @@
+name: docs
+type: public
+description: "docs：资料仓，存放资料模板等内容"
+branches:
+  - name: master
+    type: protected

@@ -28,6 +28,14 @@ Domain Manager:
     name: wuguiyuan
     domain: "鲲鹏"
     products: [HPC]    
+  - gitcode_id: sunyunyu
+    name: sunyunyu
+    domain: "鲲鹏"
+    products: [openEuler]       
+  - gitcode_id: gaojingjing2
+    name: gaojingjing
+    domain: "鲲鹏"
+    products: [openUBMC]        
 
 TW:
   - gitcode_id: wyc3111
@@ -38,7 +46,7 @@ TW:
     name: gongzhenan
     domain: "鲲鹏"
     products: [BoostKit]
-  - gitcode_id: a_little
+  - gitcode_id: weixin_46689373
     name: luoqingmei
     domain: "鲲鹏"
     products: [BoostKit]
@@ -86,6 +94,26 @@ TW:
     name: fengchunmei
     domain: "鲲鹏"
     products: [DevKit]  
+  - gitcode_id: hemiao3787
+    name: hemiao3787
+    domain: "鲲鹏"
+    products: [openEuler]  
+  - gitcode_id: xutao216
+    name: xutao
+    domain: "鲲鹏"
+    products: [openUBMC] 
+  - gitcode_id: Jaslyn_n
+    name: gaojiawen
+    domain: "鲲鹏"
+    products: [openUBMC] 
+  - gitcode_id: caixiandi
+    name: caixiandi
+    domain: "鲲鹏"
+    products: [openUBMC] 
+  - gitcode_id: AchuSoCool
+    name: renchu
+    domain: "鲲鹏"
+    products: [openUBMC]                 
 
 Translator:
   - gitcode_id: liupengroc
