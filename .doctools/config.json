@@ -361,6 +361,9 @@
     "boostkit/e2b-infra": {
       "extendConfig": "base"
     },
+    "boostkit/pvm": {
+      "extendConfig": "base"
+    },
     "boostkit/boostkit-bigdata": {
       "extendConfig": "base"
     },
