@@ -62,7 +62,6 @@ repositories:
       - boostkit/simdjson
       - boostkit/LowLatencyLib
       - boostkit/kacc_crypto
-      - boostkit/dpdk
       - boostkit/kitex
       - boostkit/brpc_UB
       - boostkit/UB-bench
@@ -102,7 +101,6 @@ repositories:
       - boostkit/kqmalloc-release
       - boostkit/jemalloc
       - boostkit/malloc-bench
-      - boostkit/suricata
       - boostkit/MicroservicesBench
       - boostkit/goservicesopt
       - boostkit/boostcore
