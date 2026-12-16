@@ -1,0 +1,18 @@
+name: dpdk
+type: public
+description: "dpdk SIG信息"
+branches:
+  - name: master
+    type: public
+  - name: dev-26.3.T
+    type: public
+  - name: poc_replace_urma
+    type: public
+  - name: poc_replace_mem
+    type: public
+  - name: poc_replace_mem_20.11
+    type: public
+  - name: poc_equiv_mem
+    type: public
+  - name: poc_equiv_mem_20.11
+    type: public

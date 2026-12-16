@@ -20,6 +20,8 @@ repositories:
       - boostkit/Megascan
       - boostkit/snort3
       - boostkit/Ultrascan
+      - boostkit/suricata
+      - boostkit/dpdk
     committers:
       - gitcode_id: guangsen
         name: 姬广森
