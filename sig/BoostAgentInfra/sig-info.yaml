@@ -46,3 +46,7 @@ repositories:
         name: 吉文克
         organization: huawei
         email: jwkchn@163.com
+      - gitcode_id: seven_xiewen
+        name: 谢文
+        organization: huawei
+        email: xiewen11@huawei.com
