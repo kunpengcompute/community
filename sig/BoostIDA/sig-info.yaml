@@ -10,6 +10,10 @@ maintainers:
     name: 姬广森
     organization: huawei
     email: jiguangsen1998@126.com
+  - gitcode_id: fatchanghao
+    name: 昌昊
+    organization: huawei
+    email: changhao20@huawei.com
 repositories:
   - repo:
       - boostkit/boostida
