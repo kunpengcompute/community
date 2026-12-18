@@ -23,6 +23,10 @@ repositories:
         name: 阮定
         organization: huawei
         email: ruanding@huawei.com
+      - gitcode_id: lgali
+        name: 吉文克
+        organization: huawei
+        email: jwkchn@163.com
   - repo:
     - boostkit/agent-benchmark
     committers:
@@ -38,3 +42,11 @@ repositories:
         name: 阮定
         organization: huawei
         email: ruanding@huawei.com
+      - gitcode_id: lgali
+        name: 吉文克
+        organization: huawei
+        email: jwkchn@163.com
+      - gitcode_id: seven_xiewen
+        name: 谢文
+        organization: huawei
+        email: xiewen11@huawei.com
