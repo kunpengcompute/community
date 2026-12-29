@@ -18,6 +18,7 @@ repositories:
   - repo:
       - boostkit/release-management
       - boostkit/skills
+      - boostkit/boostkit-ci
     committers:
       - gitcode_id: lishutian
         name: 李述田

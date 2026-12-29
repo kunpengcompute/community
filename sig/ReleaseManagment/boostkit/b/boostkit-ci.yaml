@@ -1,0 +1,6 @@
+name: boostkit-ci
+type: private
+description: "Boostkit CI SIG信息"
+branches:
+  - name: master
+    type: protected
