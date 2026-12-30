@@ -10,3 +10,6 @@ branches:
   - name: br_bk26_930
     type: protected
     create_from: master
+  - name: br_bk26_1230
+    type: protected
+    create_from: master
