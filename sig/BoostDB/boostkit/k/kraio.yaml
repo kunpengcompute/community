@@ -9,3 +9,6 @@ branches:
   - name: br_bk26_630
     type: public
     create_from: master
+  - name: br_bk26_1230
+    type: public
+    create_from: master

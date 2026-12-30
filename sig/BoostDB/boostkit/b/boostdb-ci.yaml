@@ -59,3 +59,6 @@ branches:
   - name: kernel-6.6.0-132
     type: public
     create_from: master
+  - name: br_bk26_1230
+    type: public
+    create_from: master
